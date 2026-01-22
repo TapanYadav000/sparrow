@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">sparrow</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_search">Search</string>
+    <string name="title_post">Post</string>
+    <string name="title_message">Message</string>
+    <string name="title_notification">Message</string>
+    <string name="title_profile">Profile</string>
+    <string name="reel_image">Reel image</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="post_image_desc">Post image</string>
+    <string name="received_likes">Received Likes</string>
+    <string name="received_comments">Received Comments</string>
+    <string name="sent_likes">Sent Likes</string>
+    <string name="profile_image_description">Profile Picture</string>
+    <string name="name_hint">Name</string>
+    <string name="bio_hint">Bio</string>
+    <string name="interests_hint">Interests</string>
+    <string name="colleges_hint">Enter college name if not listed</string>
+    <string name="save">Save</string>
+    <string name="College">Edit College</string>
+    <string name="profile_image_desc">Profile Image</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="end_call">Profile Image</string>
+    <string name="accept_call">Profile Image</string>
+    <string name="start_call">Profile Image</string>
+    <string name="answer_call">Profile Image</string>
+    <string name="post">post</string>
+    <string name="add_location">add_location</string>
+    <string name="add_video">add_video</string>
+    <string name="add_image">add_image</string>
+    <string name="video_icon">video_icon</string>
+    <string name="media_preview_placeholder">media_preview_placeholder</string>
+    <string name="whats_happening">whats_happening</string>
+    <string name="user_avatar">user_avatar</string>
+    <string name="play_pause">play-pause</string>
+    <string name="anonymous_mode" />
+
+
+</resources>

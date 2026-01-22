@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#80FFFFFF" /> <!-- 50% transparent white color -->
+    <corners android:radius="25dp" />
+    <size android:width="40dp" android:height="40dp" /><!-- Make it oval by using a large radius -->
+</shape>

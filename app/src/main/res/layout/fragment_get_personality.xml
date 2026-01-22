@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:background="@color/colorButton"
+        tools:context="onboard.GetPersonalityFragment">
+
+        <!-- Heading -->
+    <TextView
+        android:id="@+id/heading"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="34dp"
+        android:layout_marginEnd="16dp"
+        android:text="Discover Your Personality"
+        android:textColor="@android:color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Subheading -->
+    <TextView
+        android:id="@+id/subheading"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="Are you an introvert or extrovert? Let’s see if we vibe! ✌️"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/heading" />
+
+        <!-- Scrollable Layout for Radio Buttons -->
+
+        <!-- Continue Button -->
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="24dp"
+        android:padding="8dp"
+        app:layout_constraintBottom_toTopOf="@id/nextButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/subheading"
+        app:layout_constraintVertical_bias="1.0">
+
+        <RadioGroup
+            android:id="@+id/radioGroupGender"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="38dp"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/subheading">
+
+            <!-- Male Option -->
+            <RadioButton
+                android:id="@+id/radioINTJ"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="172dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="INTJ – Strategic Mastermind"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <!-- Female Option -->
+            <RadioButton
+                android:id="@+id/radioESFJ"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="ESFJ – Sociable Supporter"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <!-- Non-Binary Option -->
+            <RadioButton
+                android:id="@+id/radioENTJ"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="ENTJ - Decisive Leader"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <RadioButton
+                android:id="@+id/radioENTP"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="ENTP – Inventive Debater"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <RadioButton
+                android:id="@+id/radioINFJ"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="INFJ – Insightful Advocate"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <RadioButton
+                android:id="@+id/radioISTJ"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="ISTJ – Practical Planner"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+
+            <RadioButton
+                android:id="@+id/radioENFP"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="22dp"
+                android:background="@drawable/radio_button_background"
+                android:button="@null"
+                android:drawableEnd="@drawable/custom_radio_button"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:text="ENFP – Enthusiastic Visionary"
+                android:textColor="@color/colorButton"
+                android:textSize="18sp" />
+        </RadioGroup>
+    </ScrollView>
+
+    <ImageButton
+        android:id="@+id/nextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="@null"
+        android:src="@drawable/button_circle_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/scrollView"
+        app:layout_constraintVertical_bias="0.773" />
+
+    <TextView
+        android:id="@+id/sparrow_greet"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:text="Don't worry, we’ll only judge you a little."
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/nextButton"
+        app:layout_constraintEnd_toStartOf="@+id/nextButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/nextButton" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

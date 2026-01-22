@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#121212</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="thumb_tint">#BB86FC</color>
+    <color name="blue_dark">#0000FF</color>
+    <color name="indigo">#4B0082</color>
+    <color name="colorPrimary">#000000</color>
+    <color name="colorPrimaryDark">#333333</color>
+    <color name="colorAccent">#FFFFFF</color>
+    <color name="sent_message_background">#333333</color>
+    <color name="received_message_background">#444444</color>
+    <color name="sent_message_text">#FFFFFF</color>
+    <color name="received_message_text">#FFFFFF</color>
+    <color name="sent_message_time">#CCCCCC</color>
+    <color name="received_message_time">#CCCCCC</color>
+    <color name="background_day">#000000</color>
+    <color name="card_background_day">#1E1E1E</color>
+    <color name="text_primary_day">#FFFFFF</color>
+    <color name="text_secondary_day">#AAAAAA</color>
+    <color name="switch_thumb_tint_day">#BB86FC</color>
+    <color name="uiFeedbackBackground">#FFEBEE</color> <!-- Light Red -->
+    <color name="green">#32cd32</color>
+    <color name="darkgreen">#4CAF50</color>
+    <color name="messagingFeedbackBackground">#E1F5FE</color> <!-- Light Blue -->
+    <color name="profileFeedbackBackground">#E8F5E9</color> <!-- Light Green -->
+    <color name="recommendationFeedbackBackground">#FFF3E0</color> <!-- Light Orange -->
+    <color name="defaultFeedbackBackground">#F5F5F5</color> <!-- Default Grey -->
+    <color name="colorButtonSelected">#FF6200EE</color> <!-- Example color for selected state -->
+    <color name="colorButtonUnselected">#FFFFFF</color> <!-- Example color for unselected state -->
+    <color name="solidBackgroundColor">#FFDDDDDD</color> <!-- Example color -->
+    <color name="chip_background">#F1F3F4</color>
+    <color name="selected_chip_color">#FF5722</color>
+    <color name="unselected_chip_color">#E0E0E0</color>
+    <color name="button_disabled_blue">#B0BEC5</color>
+    <color name="connect_button_bg">#0A66C2</color> <!-- Original blue -->
+    <color name="connected_button_bg">#4CAF50</color> <!-- Green for connected -->
+    <color name="brandBlue">#1877F2</color>
+    <color name="brandBlueLight">#E6F0FF</color> <!-- subtle background -->
+    <color name="brandBlueDark">#145DBF</color>  <!-- pressed state -->
+
+
+
+</resources>

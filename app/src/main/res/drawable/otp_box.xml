@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft background color (light grey) -->
+    <solid android:color="#F5F5F5" />
+
+    <!-- Rounded corners -->
+    <corners android:radius="15dp" />
+
+    <!-- Light grey stroke for visibility -->
+    <stroke
+        android:width="1dp"
+        android:color="#BDBDBD" />
+</shape>

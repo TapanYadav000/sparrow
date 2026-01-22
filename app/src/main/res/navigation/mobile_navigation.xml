@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/home">
+    <fragment
+        android:id="@+id/home"
+        android:name="com.opensociety.sparrow.communitypost.CommunityPost"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_community_post">
+    <action
+        android:id="@+id/action_communityPost_to_fullScreenPostFragment"
+        app:destination="@id/fullScreenPostFragment" />
+        <action
+            android:id="@+id/action_communityPost_to_addPostFragment"
+            app:destination="@id/add" />
+        <action
+            android:id="@+id/action_communityPost_to_notificationFragment"
+            app:destination="@id/notificationFragment" />
+</fragment>
+
+    <fragment
+        android:id="@+id/getPhotoFragment"
+        android:name="com.opensociety.sparrow.onboard.GetPhotoFragment"
+        tools:layout="@layout/fragment_get_photo">
+        <action
+            android:id="@+id/action_getPhotoFragment_to_homeActivity"
+            app:destination="@id/homeActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getNameFragment"
+        android:name="com.opensociety.sparrow.onboard.GetNameFragment"
+        tools:layout="@layout/fragment_get_name">
+        <action
+            android:id="@+id/action_getNameFragment_to_homeActivity"
+            app:destination="@id/homeActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/search"
+        android:name="com.opensociety.sparrow.fragments.SearchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search" />
+    <fragment
+        android:id="@+id/add"
+        android:name="com.opensociety.sparrow.communitypost.AddPostFragment"
+        android:label="fragment_communityPost"
+        tools:layout="@layout/fragment_add_post">
+</fragment>
+
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.opensociety.sparrow.notifications.NotificationFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notification">
+
+        <action
+            android:id="@+id/action_notificationFragment_to_fullPostFragment"
+            app:destination="@id/fullPostFragment">
+            <argument
+                android:name="postId"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/profile"
+        android:name="com.opensociety.sparrow.fragments.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" >
+        <action
+            android:id="@+id/action_profileFragment_to_fullScreenPostFragment"
+            app:destination="@id/fullScreenPostFragment" />
+    </fragment>
+
+    <!-- Correct navigation action from CommunityPost to NotificationFragment -->
+    <fragment
+        android:id="@+id/communityPost"
+        android:name="com.opensociety.sparrow.communitypost.CommunityPost"
+        android:label="Community Post"
+        tools:layout="@layout/fragment_community_post">
+        <action
+            android:id="@+id/action_communityPost_to_notificationFragment"
+            app:destination="@id/notificationFragment" />
+    </fragment>
+
+<!--    <activity
+        android:id="@+id/homeActivity"
+        android:name="com.opensociety.sparrow.HomeActivity" />-->
+    <fragment
+        android:id="@+id/addPostFragment"
+        android:name="com.opensociety.sparrow.communitypost.AddPostFragment"
+        android:label="Add Post"
+        tools:layout="@layout/fragment_add_post" />
+    <fragment
+        android:id="@+id/fragment_add_post"
+        android:name="com.opensociety.sparrow.communitypost.AddPostFragment" />
+
+    <fragment
+        android:id="@+id/fullScreenPostFragment"
+        android:name="com.opensociety.sparrow.communitypost.FullPostFragment"
+        android:label="Full Screen Post"
+        tools:layout="@layout/fragment_full_post" >
+        <argument
+            android:name="postId"
+            app:argType="string" />
+    </fragment>
+
+
+    <!-- Home Activity -->
+    <activity
+        android:id="@+id/homeActivity"
+        android:name="com.opensociety.sparrow.HomeActivity" />
+
+    <fragment
+        android:id="@+id/fullPostFragment"
+        android:name="com.opensociety.sparrow.communitypost.FullPostFragment"
+        tools:layout="@layout/fragment_full_post">
+        <argument
+            android:name="postId"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/notification"
+        android:name="com.opensociety.sparrow.notifications.NotificationFragment"
+        android:label="MessageFragment">
+        <argument
+            android:name="otherUserId"
+            app:argType="string" />
+        <argument
+            android:name="username"
+            app:argType="string" />
+    </fragment>
+</navigation>
+<!--
+
+
+    -->

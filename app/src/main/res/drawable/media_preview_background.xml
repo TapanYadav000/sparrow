@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow -->
+    <item>
+        <shape>
+            <solid android:color="#55000000" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <!-- Gradient Background -->
+    <item android:top="4dp" android:left="4dp">
+        <shape>
+            <gradient
+                android:angle="45"
+                android:startColor="#E3F2FD"
+                android:endColor="#90CAF9"
+                android:type="linear" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

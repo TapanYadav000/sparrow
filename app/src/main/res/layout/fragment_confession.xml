@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".communitypost.ConfessionFragment">
+
+
+    <!-- AppBar -->
+<!--    <com.google.android.material.appbar.MaterialToolbar-->
+<!--        android:id="@+id/topAppBar"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="?attr/colorSurface"-->
+<!--        android:title="Confessions"-->
+<!--        android:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"-->
+<!--        app:menu="@menu/confession_menu" />-->
+
+    <!-- RecyclerView for Confessions -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/confessionRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingVertical="4dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:listitem="@layout/item_post"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

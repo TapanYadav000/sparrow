@@ -1,0 +1,40 @@
+<!-- res/layout/activity_report_message.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/report_message_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Message content here"
+        android:textSize="16sp"
+        android:textColor="@android:color/black"/>
+
+    <Button
+        android:id="@+id/report_button_inappropriate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Inappropriate"/>
+
+    <Button
+        android:id="@+id/report_button_spam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Spam"/>
+
+    <Button
+        android:id="@+id/report_button_violence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Violence"/>
+
+    <Button
+        android:id="@+id/report_button_other"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report Other"/>
+</LinearLayout>

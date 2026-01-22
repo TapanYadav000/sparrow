@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537949182786",
+    "project_id": "heartrate-35a8f",
+    "storage_bucket": "heartrate-35a8f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537949182786:android:3c25a1536e9aae186d46db",
+        "android_client_info": {
+          "package_name": "com.opensociety.sparrow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAtltt6_aIS904y-BrVEV4t4sShRIO7gs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

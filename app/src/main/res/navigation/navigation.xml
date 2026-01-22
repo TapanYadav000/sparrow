@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/getNameFragment">
+
+    <!-- Get Name Fragment -->
+    <fragment
+        android:id="@+id/getNameFragment"
+        android:name="com.opensociety.sparrow.onboard.GetNameFragment"
+        android:label="Get Name">
+        <action
+            android:id="@+id/action_getNameFragment_to_getGenderFragment"
+            app:destination="@id/getGenderFragment" />
+    </fragment>
+
+    <!-- Get Gender Fragment -->
+    <fragment
+        android:id="@+id/getGenderFragment"
+        android:name="com.opensociety.sparrow.onboard.GetGenderFragment"
+        android:label="Get Gender">
+        <action
+            android:id="@+id/action_getGenderFragment_to_dobFragment"
+            app:destination="@id/dobFragment" />
+    </fragment>
+
+    <!-- Date of Birth Fragment -->
+    <fragment
+        android:id="@+id/dobFragment"
+        android:name="com.opensociety.sparrow.onboard.DobFragment"
+        android:label="Date of Birth" />
+
+    <fragment
+        android:id="@+id/getCollegeFragment"
+        android:name="com.opensociety.sparrow.onboard.GetCollegeFragment"
+        android:label="Get College">
+        <action
+            android:id="@+id/action_getCollegeFragment_to_getPersonalityFragment"
+            app:destination="@id/getPersonalityFragment" />
+    </fragment>
+
+    <!-- Get Personality Fragment -->
+    <fragment
+        android:id="@+id/getPersonalityFragment"
+        android:name="com.opensociety.sparrow.onboard.GetPersonalityFragment"
+        android:label="Get Personality" />
+
+</navigation>
+
+
+

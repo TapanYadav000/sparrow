@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/report_reason_inappropriate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="It's inappropriate"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/report_reason_spam"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="It's spam"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/report_reason_violence"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Violence or threat"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="?attr/selectableItemBackground" />
+
+    <TextView
+        android:id="@+id/report_reason_other"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Other"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:clickable="true"
+        android:background="?attr/selectableItemBackground" />
+
+</LinearLayout>

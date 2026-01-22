@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- Required for internet access -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> <!-- Determine network state -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- Determine Wi-Fi state -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" /> <!-- Required for FCM to work after device boot -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required for FCM to wake the device if needed -->
+    <uses-permission android:name="android.permission.VIBRATE" /> <!-- Optional, required if you use vibration with FCM notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Scoped storage permissions -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="com.android.vending.BILLING" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Base.Theme.Sparrow"
+        tools:targetApi="31">
+        <activity
+            android:name=".verification.VerificationStatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".verification.GetVerifiedActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.PreviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".onboard.CompleteRegistrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.ConnectionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".communitypost.PostFullScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.PostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".communitypost.CommunityPostActivity"
+            android:exported="false" />
+        <activity
+            android:name=".missedonboard.GetCollegeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".missedonboard.GetNameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".missedonboard.GetPhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileFullScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".password.ResetPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".password.OtpPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".password.EmailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".onboard.SignUpActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".AddCollegeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".calls.CallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.HelpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.AboutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".calls.RingingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".calls.InCallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.PrivacyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chats.ReportMessageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.TermsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.EditProfilePhotoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FullScreenPostsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FullScreenImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".notification.LikesNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chats.ChatFullImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chats.ImagePreviewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OtherUserProfileActivity"
+            android:exported="true" /> <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.VIEW" /> -->
+        <!-- <category android:name="android.intent.category.DEFAULT" /> -->
+        <!-- <category android:name="android.intent.category.BROWSABLE" /> -->
+        <!-- <data -->
+        <!-- android:host="://659e-2405-201-6005-8c7-d0bd-658c-3157-83c5.ngrok-free.app" -->
+        <!-- android:pathPrefix="/profile/getprofile" -->
+        <!-- android:scheme="https" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> -->
+        <activity
+            android:name=".payment.PaywallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CollegeNameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CollegeDataActivity"
+            android:exported="false" />
+        <activity
+            android:name=".chats.ChatActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true">
+
+            <!-- <intent-filter> -->
+            <!-- <action android:name="ACTION_CHAT" /> -->
+            <!-- <category android:name="android.intent.category.DEFAULT" /> -->
+            <!-- </intent-filter> -->
+        </activity>
+        <activity
+            android:name=".CollegeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserPostDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserProfilePagerAdapterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UploadProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserDataActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OtpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UsersProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookmarksActivity"
+            android:exported="false" />
+        <activity
+            android:name=".settings.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:label="@string/title_activity_home"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Deep link intent filter for posts -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="sparrow.theopensociety.in"
+                    android:pathPrefix="/community/post"
+                    android:scheme="https" />
+            </intent-filter>
+        </activity> <!-- Add provider for Selected Photos Access -->
+        <!-- FCM Service -->
+        <service
+            android:name=".notification.MyFirebaseMessagingService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service> <!-- Add provider for Selected Photos Access -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.opensociety.sparrow.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true"
+            tools:replace="android:authorities">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

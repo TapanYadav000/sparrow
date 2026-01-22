@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/getNameFragment">
+
+    <fragment
+        android:id="@+id/getNameFragment"
+        android:name="com.opensociety.sparrow.onboard.GetNameFragment"
+        tools:layout="@layout/fragment_get_name">
+        <action
+            android:id="@+id/action_getNameFragment_to_usernameFragment"
+            app:destination="@id/usernameFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/usernameFragment"
+        android:name="com.opensociety.sparrow.onboard.UsernameFragment"
+        tools:layout="@layout/fragment_username">
+        <action
+            android:id="@+id/action_usernameFragment_to_PhoneNumberFragment"
+            app:destination="@id/PhoneNumberFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/PhoneNumberFragment"
+        android:name="com.opensociety.sparrow.onboard.PhoneNumberFragment"
+        tools:layout="@layout/fragment_phone_number">
+        <action
+            android:id="@+id/action_phonenumberFragment_to_getCollegeFragment"
+            app:destination="@id/getCollegeFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/getCollegeFragment"
+        android:name="com.opensociety.sparrow.onboard.GetCollegeFragment"
+        tools:layout="@layout/fragment_get_college">
+        <action
+            android:id="@+id/action_getCollegeFragment_to_passwordFragment"
+            app:destination="@id/passwordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/passwordFragment"
+        android:name="com.opensociety.sparrow.onboard.PasswordFragment"
+        tools:layout="@layout/fragment_password">
+        <action
+            android:id="@+id/action_passwordFragment_to_getOtpFragment"
+            app:destination="@id/getOtpFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getOtpFragment"
+        android:name="com.opensociety.sparrow.onboard.GetOtpFragment"
+        tools:layout="@layout/fragment_get_otp">
+        <action
+            android:id="@+id/action_getOtpFragment_to_confirmationFragment"
+            app:destination="@id/confirmationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/confirmationFragment"
+        android:name="com.opensociety.sparrow.onboard.ConfirmationFragment"
+        tools:layout="@layout/fragment_confirmation">
+        <action
+            android:id="@+id/action_confirmationFragment_to_homeActivity"
+            app:destination="@id/homeActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emailFragment"
+        android:name="com.opensociety.sparrow.onboard.EmailFragment"
+        tools:layout="@layout/fragment_email">
+        <action
+            android:id="@+id/action_emailFragment_to_getPhotoFragment"
+            app:destination="@id/PhoneNumberFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getPhotoFragment"
+        android:name="com.opensociety.sparrow.onboard.GetPhotoFragment"
+        tools:layout="@layout/fragment_get_photo">
+        <action
+            android:id="@+id/action_getPhotoFragment_to_getNameFragment"
+            app:destination="@id/getNameFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dobFragment"
+        android:name="com.opensociety.sparrow.onboard.DobFragment"
+        tools:layout="@layout/fragment_dob">
+        <action
+            android:id="@+id/action_dobFragment_to_getGenderFragment"
+            app:destination="@id/getGenderFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getGenderFragment"
+        android:name="com.opensociety.sparrow.onboard.GetGenderFragment"
+        tools:layout="@layout/fragment_get_gender">
+        <action
+            android:id="@+id/action_getGenderFragment_to_orientationFragment"
+            app:destination="@id/orientationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orientationFragment"
+        android:name="com.opensociety.sparrow.onboard.OrientationFragment"
+        tools:layout="@layout/fragment_orientation">
+        <action
+            android:id="@+id/action_orientationFragment_to_getBioFragment"
+            app:destination="@id/getBioFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getBioFragment"
+        android:name="com.opensociety.sparrow.onboard.GetBioFragment"
+        tools:layout="@layout/fragment_get_bio">
+        <action
+            android:id="@+id/action_getBioFragment_to_loveLangFragment"
+            app:destination="@id/loveLangFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loveLangFragment"
+        android:name="com.opensociety.sparrow.onboard.LoveLangFragment"
+        tools:layout="@layout/fragment_love_lang">
+        <action
+            android:id="@+id/action_loveLangFragment_to_getPersonalityFragment"
+            app:destination="@id/getPersonalityFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/getPersonalityFragment"
+        android:name="com.opensociety.sparrow.onboard.GetPersonalityFragment"
+        tools:layout="@layout/fragment_get_personality">
+        <action
+            android:id="@+id/action_getPersonalityFragment_to_interestFragment"
+            app:destination="@id/interestFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/interestFragment"
+        android:name="com.opensociety.sparrow.onboard.InterestFragment"
+        tools:layout="@layout/fragment_interest">
+        <action
+            android:id="@+id/action_interestFragment_to_getCollegeFragment"
+            app:destination="@id/getCollegeFragment" />
+    </fragment>
+
+
+    <activity
+        android:id="@+id/homeActivity"
+        android:name="com.opensociety.sparrow.HomeActivity" />
+</navigation>
+
+
+

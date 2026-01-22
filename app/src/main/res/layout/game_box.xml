@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/number_picker_background"
+    android:padding="8dp"
+    android:elevation="4dp">
+
+    <!-- Game instructions or hint -->
+    <TextView
+        android:id="@+id/game_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose Truth or Dare"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:hint="Truth or Dare"
+        android:visibility="visible"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Buttons for Truth and Dare -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/truth_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Truth"
+            android:textSize="16sp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/button_background"
+        android:textColor="@color/colorAccent"/>
+
+        <Button
+            android:id="@+id/dare_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dare"
+            android:textSize="16sp"
+            android:background="@drawable/button_background"
+        android:textColor="@color/colorAccent"/>
+    </LinearLayout>
+   <!-- <TextView
+        android:id="@+id/game_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:padding="8dp"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:hint="Flirt at Ultimate Level"
+        android:visibility="visible" />-->
+</LinearLayout>
+

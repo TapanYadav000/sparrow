@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorPrimary"
+    android:padding="8dp"
+    android:fitsSystemWindows="true">
+
+    <!-- Top bar layout -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/chat_user_profile_image"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/user23"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="8dp"
+            app:civ_border_color="@android:color/black"
+            app:civ_border_width="1dp" />
+
+        <LinearLayout
+            android:id="@+id/chat_user_info_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_toEndOf="@id/chat_user_profile_image"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                android:id="@+id/chat_user_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Username"
+                android:textColor="?attr/colorAccent"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+         <!--   <TextView
+                android:id="@+id/chat_user_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Online"
+                android:textSize="12sp"
+                android:textColor="@android:color/darker_gray" />-->
+        </LinearLayout>
+
+<!--        <ImageButton-->
+<!--            android:id="@+id/start_call_button"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:background="@null"-->
+<!--            android:src="@drawable/telephone"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:layout_marginEnd="55dp"-->
+<!--            app:tint="@color/colorAccent" />-->
+        <ImageButton
+            android:id="@+id/more_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:src="@drawable/more24"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="8dp"
+            app:tint="@color/colorAccent" />
+    </RelativeLayout>
+
+    <!-- Chat messages RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/chat_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:layout_margin="6dp"
+        android:scrollbars="none"/>
+
+    <!-- Message input layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/message_input_background"
+        android:padding="8dp"
+        android:layout_margin="4dp"
+        android:elevation="2dp">
+
+        <EditText
+            android:id="@+id/chat_message_input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Message"
+            android:inputType="text"
+            android:padding="8dp"
+            android:background="@null"
+            android:textColor="@color/sent_message_text"
+            android:imeOptions="actionSend"
+            android:maxLines="3"/>
+
+        <ImageButton
+            android:id="@+id/game_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:src="@drawable/joystick"
+            android:layout_marginStart="8dp"
+            app:tint="@color/colorAccent" />
+
+      <!--  <ImageButton
+            android:id="@+id/image_gallery_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:src="@drawable/imagegallery"
+            android:layout_marginStart="8dp"
+            app:tint="@color/colorAccent" />-->
+
+        <ImageButton
+            android:id="@+id/chat_send_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Send"
+            android:src="@drawable/isend"
+            app:tint="@color/colorAccent" />
+    </LinearLayout>
+</LinearLayout>
+
+

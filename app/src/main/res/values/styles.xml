@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom style for BottomNavigationView item active indicator -->
+    <style name="NoActiveIndicator">
+        <item name="itemBackground">@drawable/custom_bottom_nav_item_background</item>
+    </style>
+
+    <style name="Theme." parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Other theme items like colorPrimary, etc. -->
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <!-- Custom style for BottomNavigationView -->
+    <style name="CustomBottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemBackground">@drawable/custom_bottom_nav_item_background</item>
+        <item name="itemIconTint">@color/custom_bottom_nav_selector</item>
+        <item name="itemTextColor">@color/custom_bottom_nav_selector</item>
+        <item name="android:background">@color/white</item> <!-- whole nav bar background -->
+    </style>
+
+<!--    <style name="CustomDatePicker" parent="Widget.Material3.DatePicker">-->
+<!--        <item name="android:background">#FFFFFF</item>-->
+<!--    </style>-->
+
+    <style name="CustomSpinner">
+        <!-- Change spinner text color to white -->
+        <item name="android:textColor">@color/black</item>
+    </style>
+    <style name="CustomDatePickerTextColor">
+        <!-- Set the text color to white for the DatePicker's elements -->
+        <item name="android:textColor">@color/black</item>
+
+        <!-- Optional: Change the color of the day, month, and year text -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/black</item>
+    </style>
+
+    <style name="TextInputStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/black</item>
+        <item name="boxStrokeColor">@color/colorButton</item>
+        <item name="boxCornerRadiusTopStart">15dp</item>
+        <item name="boxCornerRadiusTopEnd">15dp</item>
+        <item name="boxCornerRadiusBottomStart">15dp</item>
+        <item name="boxCornerRadiusBottomEnd">15dp</item>
+    </style>
+
+    <style name="TextInputHintStyle" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/colorButton</item> <!-- Floating hint color -->
+        <item name="android:textSize">12sp</item> <!-- Adjust floating hint size -->
+    </style>
+
+    <style name="InterestButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/button_background</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:layout_margin">4dp</item>
+    </style>
+
+    <style name="ViewPagerCornerRadius">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerRadius">16dp</item> <!-- Adjust the radius as needed -->
+    </style>
+
+</resources>
+
+
+

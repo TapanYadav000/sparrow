@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_location">add_location</string>
+    <string name="add_video">add_video</string>
+    <string name="add_image">add_image</string>
+    <string name="media_preview_placeholder">media_preview_placeholder</string>
+    <string name="whats_happening">whats_happening</string>
+    <string name="user_avatar">user_avatar</string>
+</resources>

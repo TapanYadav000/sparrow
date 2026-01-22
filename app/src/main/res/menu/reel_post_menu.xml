@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_report_post"
+        android:title="Report Post" />
+    <item
+        android:id="@+id/menu_dating_suggestion"
+        android:title="Dating Suggestion" />
+    <item
+        android:id="@+id/menu_request"
+        android:title="Request" />
+</menu>

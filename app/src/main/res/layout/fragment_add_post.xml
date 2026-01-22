@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:fitsSystemWindows="true"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header: Avatar + Post Button -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <!-- User Avatar -->
+            <ImageView
+                android:id="@+id/imageView_userAvatar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="4dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/user23"
+                android:contentDescription="@string/user_avatar"
+                android:background="@drawable/avatar_background"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <!-- Anonymous Toggle -->
+            <ImageButton
+                android:id="@+id/button_anonymousToggle"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="16dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/anonymous_mode"
+                android:padding="6dp"
+                android:src="@drawable/ic_anonymous_off"
+                android:tooltipText="Post Anonymously"
+                app:layout_constraintEnd_toStartOf="@+id/button_post"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Anonymous explanation text below toggle -->
+            <TextView
+                android:id="@+id/text_anonymousInfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="      Post \n anonymously"
+                android:textColor="#757575"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toEndOf="@+id/button_anonymousToggle"
+                app:layout_constraintStart_toStartOf="@id/button_anonymousToggle"
+                app:layout_constraintTop_toBottomOf="@id/button_anonymousToggle" />
+
+            <!-- Post Button -->
+            <Button
+                android:id="@+id/button_post"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/blue"
+                android:text="@string/post"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+        <TextView
+            android:id="@+id/textView_replyingTo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:textSize="14sp"
+            android:textColor="@color/gray"
+            android:textStyle="italic"
+            android:layout_marginBottom="8dp"
+            />
+
+        <!-- Post Title -->
+        <EditText
+            android:id="@+id/editText_postTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Add a title..."
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:inputType="textCapSentences"
+            android:background="@null"
+            android:paddingVertical="12dp"
+            android:maxLines="2" />
+
+        <!-- Post Content -->
+        <EditText
+            android:id="@+id/editText_postContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Write your thoughts here..."
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:minLines="8"
+            android:maxLines="100"
+            android:gravity="top|start"
+            android:inputType="textMultiLine|textCapSentences"
+            android:scrollbars="vertical"
+            android:overScrollMode="always"
+            />
+
+
+        <!-- Media Preview Section -->
+        <FrameLayout
+            android:id="@+id/mediaPreviewContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/media_preview_background">
+
+            <ImageView
+                android:id="@+id/imageView_mediaPreview"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/media_preview_placeholder"
+                android:visibility="gone" />
+
+            <androidx.media3.ui.PlayerView
+                android:id="@+id/imageView_videoIcon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/documentPreviewContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                android:padding="8dp"
+                android:background="@drawable/media_preview_background">
+
+                <ImageView
+                    android:id="@+id/imageView_documentIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/docs"
+                    android:layout_marginEnd="8dp" />
+
+                <TextView
+                    android:id="@+id/textView_documentName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@android:color/black"
+                    android:textSize="16sp"
+                    android:ellipsize="end"
+                    android:maxLines="1" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <!-- Attach Media Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="12dp"
+            android:weightSum="2">
+
+            <ImageButton
+                android:id="@+id/button_addImage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null"
+                android:src="@drawable/image"
+                android:contentDescription="@string/add_image" />
+
+            <ImageButton
+                android:id="@+id/button_addVideo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null"
+                android:src="@drawable/videocamera"
+                android:contentDescription="@string/add_video" />
+        </LinearLayout>
+
+        <!-- Category Selection Section -->
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroup_categories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:layoutDirection="ltr"
+            android:padding="4dp"
+            app:chipSpacing="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:selectionRequired="false"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_first"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Exams"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_second"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Opportunities"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_third"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Events"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_fourth"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Confessions"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_fifth"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Campus"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip_sixth"
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ask Help"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+            <com.google.android.material.chip.Chip
+                style="@style/Widget.MaterialComponents.Chip.Choice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Others"
+                android:textStyle="bold"
+                android:textColor="@color/chip_text_color_selector"
+                app:chipBackgroundColor="@color/chip_color_selector"
+                app:chipStrokeWidth="1dp" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+    </LinearLayout>
+</ScrollView>

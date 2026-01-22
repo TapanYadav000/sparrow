@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sparrow" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+
+    </style>
+
+    <style name="Theme.Sparrow" parent="Base.Theme.Sparrow" />
+    <style name="CustomBottomNavigationViewLight" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemBackground">@drawable/custom_bottom_nav_item_background</item>
+        <item name="itemIconTint">@color/custom_bottom_nav_selector</item>
+        <item name="itemTextColor">@color/custom_bottom_nav_selector</item>
+        <item name="android:background">@color/white</item> <!-- whole nav bar background -->
+    </style>
+
+</resources>
